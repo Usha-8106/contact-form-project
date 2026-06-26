@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini Web Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2>My Web Project</h2>
+  </nav>
+
+  <section class="form-section">
+    <h3>Contact Form</h3>
+
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Name">
+      <input type="email" id="email" placeholder="Email">
+      <button type="submit">Submit</button>
+      <p id="error"></p>
+    </form>
+  </section>
+
+  <section class="todo-section">
+    <h3>To-Do List</h3>
+
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add</button>
+
+    <ul id="taskList"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
